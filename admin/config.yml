@@ -1,0 +1,27 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images"
+public_folder: "/images"
+
+collections:
+  - name: "content"
+    label: "Page Content"
+    files:
+      - label: "Oxford Milonga Content"
+        name: "content"
+        file: "content.json"
+        fields:
+          - {label: "Next Milonga - Date & Time", name: "next_date", widget: "text", default: "Fri 30 Jan 2026 · 8:00–11:15"}
+          - {label: "Next Milonga - Doors & Price", name: "next_doors", widget: "text", default: "Doors 7:45 · £12 / £10"}
+          - {label: "2026 Dates - Description", name: "dates_2026", widget: "markdown", default: "Last Friday of the month (except Aug / Nov* / Dec)<br>\n* hall unavailable"}
+          - {label: "Traffic Note", name: "traffic_note", widget: "markdown", default: "New Oxford congestion cameras: if you drive in from bypass along Botley Road as normal there are no congestion cameras!"}
+          - {label: "Venue - Name", name: "venue_name", widget: "text", default: "West Oxford Community Centre"}
+          - {label: "Venue - Address", name: "venue_address", widget: "text", default: "Botley Road · OX2 0BT"}
+          - {label: "Parking Info", name: "parking_info", widget: "markdown"}
+          - {label: "Help Message", name: "help_message", widget: "markdown", default: "Coming a bit early to help set up and staying to clear up increases dance time in our limited hall time."}
+          - {label: "Etiquette", name: "etiquette", widget: "text", default: "Cabeceo · Line of dance"}
+          - {label: "Contact Email", name: "contact_email", widget: "text", default: "oxfordmilonga@gmail.com"}
+          - {label: "Facebook Group URL", name: "facebook_url", widget: "text", default: "https://www.facebook.com/groups/919912082056800/"}
+          - {label: "Footer Text", name: "footer", widget: "text", default: "Community-run · Respectful dancing · Help set up & clear up"}
